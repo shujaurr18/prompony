@@ -358,6 +358,17 @@ const PrivacyPolicy = () => {
               take into consideration any suggestions from your end.
             </p>
           </div>
+          <p className="mt-8 text-[11px] text-gray-400 text-center">
+            Engineered by Code Baiz -{" "}
+            <a
+              href="https://www.codebaiz.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-400 underline underline-offset-2 transition-colors hover:text-gray-500"
+            >
+              www.codebaiz.com
+            </a>
+          </p>
         </div>
       </div>
     </div>
